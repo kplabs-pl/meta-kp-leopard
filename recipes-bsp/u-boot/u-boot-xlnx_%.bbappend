@@ -11,6 +11,7 @@ SRC_URI:append = " \
     file://nand_max_chips.cfg \
     file://misc.c;subdir=${S}/arch/arm/mach-zynqmp/ \
     file://0001-Support-setting-MAC-address-based-on-PN-version-runn.patch \
+    file://disable-tcp.cfg \
 "
 
 # Setting UBOOT_LOCALVERSION directly causes bitbake error `The metadata is not deterministic and this needs to be fixed.`
