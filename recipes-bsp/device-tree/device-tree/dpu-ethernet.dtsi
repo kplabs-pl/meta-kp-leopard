@@ -1,5 +1,7 @@
 &gem2 {
     phy-handle = <&phy0>;
+    local-mac-address = [02 c0 f1 d7 da 31];
+
     mdio {
       phy0: phy@0 {
          reg = <0>;
