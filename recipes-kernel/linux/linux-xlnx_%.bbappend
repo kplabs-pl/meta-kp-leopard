@@ -1,7 +1,7 @@
 FILESEXTRAPATHS:prepend := "${THISDIR}/${PN}:"
 
 KMACHINE:leopard-ebb ?= 'leopard-ebb'
-KMACHINE:leopard-dpu ?= 'leopard-dpu'
+KMACHINE:leopard-dpu-any ?= 'leopard-dpu'
 
 SRC_URI:append = " \
     file://disable_unused_kernel_features.cfg \

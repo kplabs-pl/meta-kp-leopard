@@ -2,7 +2,7 @@ LICENSE = "CLOSED"
 
 inherit base-leopard-image
 
-IMAGE_INSTALL:append:leopard-dpu = " \
+IMAGE_INSTALL:append:leopard-dpu-any = " \
     leopard-communication-hub \
 "
 

@@ -7,7 +7,7 @@ SRC_URI = " \
     file://boot-flash-partitions.dtsi \
 "
 
-SRC_URI:append:leopard-dpu = " \
+SRC_URI:append:leopard-dpu-any = " \
     file://dpu-boot-flash-controller.dtsi \
     file://dpu-sata-control.dtsi \
     file://dpu-ethernet.dtsi \
@@ -28,7 +28,7 @@ EXTRA_DT_INCLUDE_FILES:append = " \
     boot-flash-partitions.dtsi \
 "
 
-EXTRA_DT_INCLUDE_FILES:append:leopard-dpu = " \
+EXTRA_DT_INCLUDE_FILES:append:leopard-dpu-any = " \
     dpu-boot-flash-controller.dtsi \
     dpu-sata-control.dtsi \
     dpu-ethernet.dtsi \
@@ -42,7 +42,7 @@ EXTRA_DT_INCLUDE_FILES:append:leopard-ebb = " \
     ebb-sata-control.dtsi \
 "
 
-EXTRA_DT_FILES:append:leopard-dpu = " \
+EXTRA_DT_FILES:append:leopard-dpu-any = " \
     overlay/leopard-spi-slave-overlay.dtsi \
 "
 
