@@ -4,7 +4,7 @@ DESCRIPTION = "Leopard SPI Slave service which loads devicetree overlay after ke
 modules with leopard-spidev and leopard-spi are loaded \
 "
 
-COMPATIBLE_MACHINE = "^(leopard-dpu)$"
+COMPATIBLE_MACHINE = "^(leopard-dpu-any)$"
 
 FILESEXTRAPATHS:prepend := "${THISDIR}/rules.d:"
 

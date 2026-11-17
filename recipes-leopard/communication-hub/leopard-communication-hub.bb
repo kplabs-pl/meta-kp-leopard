@@ -1,7 +1,7 @@
 SUMMARY = "Communication Hub"
 LICENSE = "CLOSED"
 
-COMPATIBLE_MACHINE = "^(leopard-dpu)$"
+COMPATIBLE_MACHINE = "^(leopard-dpu-any)$"
 
 inherit systemd
 

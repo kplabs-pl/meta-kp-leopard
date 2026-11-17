@@ -12,7 +12,7 @@ SRC_URI:append:leopard-ebb = " \
     file://ebb-leopard-boot-flash.cmd \
 "
 
-SRC_URI:append:leopard-dpu = " \
+SRC_URI:append:leopard-dpu-any = " \
     file://dpu-leopard-boot-flash.cmd \
 "
 
