@@ -47,3 +47,12 @@ EXTRA_DT_FILES:append:leopard-dpu-any = " \
 "
 
 YAML_ENABLE_DT_OVERLAY = "1"
+
+# Leopard DPU with Off-The-Shelf Interface Board; must come after dpu-ethernet.dtsi
+SRC_URI:append:leopard-dpu-any-ots-ib = " \
+    file://ots-ib-ethernet.dtsi \
+"
+
+EXTRA_DT_INCLUDE_FILES:append:leopard-dpu-any-ots-ib = " \
+    ots-ib-ethernet.dtsi \
+"

@@ -5,7 +5,11 @@ This layer provides boot firmware and linux image for KP Labs' Leopard DPU and L
 
 ## Available machines
 
-- ``leopard-dpu`` - Leopard DPU
+- ``leopard-dpu`` - Leopard DPU (deprecated)
+- ``leopard-dpu-zu9eg`` - Leopard DPU, ZynqMP ZU9EG variant
+- ``leopard-dpu-zu15eg`` - Leopard DPU, ZynqMP ZU15EG variant
+- ``leopard-dpu-zu9eg-ots-ib`` - Leopard DPU with Off-The-Shelf Interface Board, ZynqMP ZU9EG variant
+- ``leopard-dpu-zu15eg-ots-ib`` - Leopard DPU with Off-The-Shelf Interface Board, ZynqMP ZU15EG variant
 - ``leopard-ebb`` - Leopard EBB
 
 

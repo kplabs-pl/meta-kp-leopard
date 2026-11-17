@@ -8,6 +8,7 @@ SRC_URI:append = " \
 FILESEXTRAPATHS:prepend := "${THISDIR}/clock-generator:"
 
 KP_CLOCK_GENERATOR_CONFIG_FILE ?= "kp_clockGenerator_registerConfig.h"
+KP_CLOCK_GENERATOR_CONFIG_FILE:leopard-dpu-any-ots-ib = "kp-ots-ib-clock-generator-config.h"
 KP_CLOCK_GENERATOR_CONFIG_FILE[doc] = "File with SI5338 clock generator configuration, generated with ClockBuilder Pro"
 
 SRC_URI:append = " \
