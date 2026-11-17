@@ -5,6 +5,9 @@ inherit bitstream systemd
 
 COMPATIBLE_MACHINE = "^(leopard-dpu-any-ots-ib)$"
 
+PROVIDES += "ots-ib-bitstream"
+RPROVIDES:${PN} += "ots-ib-bitstream"
+
 LEOPARD_DEFAULT_XSA_BASE_NAME:leopard-dpu-zu9eg-ots-ib = "leopard_ots_ib_base_zu9"
 LEOPARD_DEFAULT_XSA_BASE_NAME:leopard-dpu-zu15eg-ots-ib = "leopard_ots_ib_base_zu15"
 
@@ -44,4 +47,4 @@ do_install:append() {
     install -m 0644 ${WORKDIR}/autoload-ots-ib-bitstream.service ${D}${systemd_system_unitdir}
 }
 
-do_unpack[depends] += "external-hdf:do_deploy"
+do_unpack[depends] += "virtual/hdf:do_deploy"

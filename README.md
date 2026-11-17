@@ -12,6 +12,13 @@ This layer provides boot firmware and linux image for KP Labs' Leopard DPU and L
 - ``leopard-dpu-zu15eg-ots-ib`` - Leopard DPU with Off-The-Shelf Interface Board, ZynqMP ZU15EG variant
 - ``leopard-ebb`` - Leopard EBB
 
+### Leopard DPU with Off-The-Shelf Interface Board
+
+Images built for ``leopard-dpu-*-ots-ib`` machines install ``ots-ib-bitstream``. By default it is provided by
+``reference-ots-ib-bitstream``, which builds bitstream and device tree overlay from the machine's hardware design
+(``virtual/hdf``, e.g. ``external-hdf`` with ``HDF_URI`` pointing to the reference OTS-IB .xsa). To use a custom
+implementation, provide ``ots-ib-bitstream`` from another recipe and set ``PREFERRED_PROVIDER_ots-ib-bitstream``.
+
 
 ## Available Targets
 

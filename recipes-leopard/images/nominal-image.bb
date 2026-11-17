@@ -12,7 +12,7 @@ IMAGE_INSTALL:append:leopard-ebb = " \
 "
 
 IMAGE_INSTALL:append:leopard-dpu-any-ots-ib = " \
-    reference-ots-ib-bitstream \
+    ots-ib-bitstream \
     leopard-dpu-ots-ib-peripherals-rules \
     libgpiod-tools \
     spitools \

@@ -10,7 +10,7 @@ IMAGE_INSTALL:append:leopard-dpu-any = " \
 "
 
 IMAGE_INSTALL:append:leopard-dpu-any-ots-ib = " \
-    reference-ots-ib-bitstream \
+    ots-ib-bitstream \
     leopard-dpu-ots-ib-peripherals-rules \
     can-utils \
 "
