@@ -1,7 +1,7 @@
 
 echo "Running Leopard sd-boot.scr"
 
-setenv bootargs "console=ttyPS0,115200 earlycon root=/dev/mmcblk0p2 ro rootwait"
+setenv bootargs "console=ttyPS0,115200 earlycon root=/dev/mmcblk0p2 ro rootwait kp-image-source=sd"
 
 if test -e ${devtype} ${devnum}:${distro_bootpart} /Image; then
     echo "/Image found"
