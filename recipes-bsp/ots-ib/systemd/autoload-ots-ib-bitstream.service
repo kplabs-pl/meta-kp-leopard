@@ -1,0 +1,10 @@
+[Unit]
+Description="Autoload bitstream for Leopard DPU with OTS-IB"
+Before=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/fpgautil -b /usr/lib/firmware/reference-ots-ib-bitstream/bitstream.bit.bin -o /usr/lib/firmware/reference-ots-ib-bitstream/overlay.dtbo
+
+[Install]
+WantedBy=multi-user.target

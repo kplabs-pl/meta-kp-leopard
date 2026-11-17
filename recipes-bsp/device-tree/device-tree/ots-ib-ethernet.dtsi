@@ -1,0 +1,45 @@
+
+&gem0 {
+    status = "disabled";
+};
+
+&gem1 {
+    status = "disabled";
+};
+
+/* GEM2 - RGMII, owns the MDIO bus with external PHYs */
+&gem2 {
+    status = "okay";
+    phy-handle = <&gem2_phy>;
+    phy-mode = "rgmii-id";
+
+    local-mac-address = [02 c0 f1 d7 fa 31];
+
+    mdio2: mdio {
+        #address-cells = <1>;
+        #size-cells = <0>;
+
+        gem2_phy: phy@0 {
+            reg = <0>;
+            compatible = "ethernet-phy-id004d.d074";
+            vddio-supply = <&vddio>;
+            qca,clk-out-strength = <0>;
+        };
+
+        /* AR8033 for GEM0 SGMII */
+        gem0_phy: phy@1 {
+            compatible = "ethernet-phy-id004d.d074";
+            reg = <1>;
+            phy-mode = "sgmii";
+            vddio-supply = <&vddio>;
+        };
+
+        /* AR8033 for GEM1 SGMII */
+        gem1_phy: phy@2 {
+            compatible = "ethernet-phy-id004d.d074";
+            reg = <2>;
+            phy-mode = "sgmii";
+            vddio-supply = <&vddio>;
+        };
+    };
+};

@@ -1,0 +1,2 @@
+SUBSYSTEM=="tty", ATTR{iomem_base}=="0xFF010000", SYMLINK+="rs422_1"
+SUBSYSTEM=="tty", ATTR{iomem_base}=="0xA0020000", SYMLINK+="rs422_2"

@@ -1,0 +1,31 @@
+/* GEM0 - SGMII via PCS/PMA, external PHY on GEM2's MDIO */
+&gem0 {
+    status = "okay";
+    phy-handle = <&gem0_phy>;  /* Points to AR8033 on GEM2's MDIO */
+
+    /* PCS/PMA internal PHY on GEM0's MDIO (phyad=3) */
+    mdio0: mdio {
+        #address-cells = <1>;
+        #size-cells = <0>;
+
+        pcs_pma0: phy@3 {
+            reg = <3>;
+        };
+    };
+};
+
+/* GEM1 - SGMII via PCS/PMA, external PHY on GEM1's MDIO */
+&gem1 {
+    status = "okay";
+    phy-handle = <&gem1_phy>;  /* Points to AR8033 on GEM1's MDIO */
+
+    /* PCS/PMA internal PHY on GEM0's MDIO (phyad=4) */
+    mdio1: mdio {
+        #address-cells = <1>;
+        #size-cells = <0>;
+
+        pcs_pma1: phy@4 {
+            reg = <4>;
+        };
+    };
+};

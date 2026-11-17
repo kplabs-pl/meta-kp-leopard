@@ -1,0 +1,17 @@
+/*
+ * axi_gpio_spw
+ * - channel 0: spw_a
+ * - channel 1: spw_b
+*/
+
+&axi_gpio_spw {
+    gpio-line-names =
+        "spw_a_sin",
+        "spw_a_din",
+        "spw_a_sout",
+        "spw_a_dout",
+        "spw_b_sin",
+        "spw_b_din",
+        "spw_b_sout",
+        "spw_b_dout";
+};
