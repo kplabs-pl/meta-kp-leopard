@@ -8,10 +8,7 @@ COMPATIBLE_MACHINE = "^(leopard-dpu-any-ots-ib)$"
 PROVIDES += "ots-ib-bitstream"
 RPROVIDES:${PN} += "ots-ib-bitstream"
 
-LEOPARD_DEFAULT_XSA_BASE_NAME:leopard-dpu-zu9eg-ots-ib = "leopard_ots_ib_base_zu9"
-LEOPARD_DEFAULT_XSA_BASE_NAME:leopard-dpu-zu15eg-ots-ib = "leopard_ots_ib_base_zu15"
-
-BITSTREAM_NAME ?= "${LEOPARD_DEFAULT_XSA_NAME_BASE}"
+BITSTREAM_NAME = "reference-ots-ib-bitstream"
 BITSTREAM_HDF_FILE ?= "${DEPLOY_DIR_IMAGE}/${MACHINE}.xsa"
 
 FILESEXTRAPATHS:prepend := "${THISDIR}/overlays:"

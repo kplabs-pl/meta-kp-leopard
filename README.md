@@ -5,7 +5,7 @@ This layer provides boot firmware and linux image for KP Labs' Leopard DPU and L
 
 ## Available machines
 
-- ``leopard-dpu`` - Leopard DPU (deprecated)
+- ``leopard-dpu`` - Leopard DPU (deprecated), falls back to `leopard-dpu-zu9eg`; Will be removed in future releases
 - ``leopard-dpu-zu9eg`` - Leopard DPU, ZynqMP ZU9EG variant
 - ``leopard-dpu-zu15eg`` - Leopard DPU, ZynqMP ZU15EG variant
 - ``leopard-dpu-zu9eg-ots-ib`` - Leopard DPU with Off-The-Shelf Interface Board, ZynqMP ZU9EG variant
@@ -14,10 +14,9 @@ This layer provides boot firmware and linux image for KP Labs' Leopard DPU and L
 
 ### Leopard DPU with Off-The-Shelf Interface Board
 
-Images built for ``leopard-dpu-*-ots-ib`` machines install ``ots-ib-bitstream``. By default it is provided by
-``reference-ots-ib-bitstream``, which builds bitstream and device tree overlay from the machine's hardware design
-(``virtual/hdf``, e.g. ``external-hdf`` with ``HDF_URI`` pointing to the reference OTS-IB .xsa). To use a custom
-implementation, provide ``ots-ib-bitstream`` from another recipe and set ``PREFERRED_PROVIDER_ots-ib-bitstream``.
+Images built for ``leopard-dpu-<zu9eg|zu15eg>-ots-ib`` require ``ots-ib-bitstream`` provider. KP Labs provide default ``reference-ots-ib-bitstream`` within this layer. It depends on Vivado design which has to be provided by user. Documentation on how to create such Vivado design is available on docs.kplabs.space
+
+User can provide their own ``ots-ib-bitstream``, just set `PREFERRED_PROVIDER_ots-ib-bitstream = "your_recipe"` in your machine definition file.
 
 
 ## Available Targets
