@@ -11,8 +11,8 @@
 / {
     aliases {
         ethernet0 = &gem2;   /* pn_rgmii */
-        ethernet1 = &gem1;   /* sgmii1 */
-        ethernet2 = &gem0;   /* sgmii0 */
+        ethernet1 = &gem1;   /* sgmii2 */
+        ethernet2 = &gem0;   /* sgmii1 */
     };
 };
 
