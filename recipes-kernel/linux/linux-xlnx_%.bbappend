@@ -15,4 +15,9 @@ SRC_URI:append:leopard-ebb = " \
     file://fan-controller-support.cfg \
 "
 
+SRC_URI:append:leopard-dpu-any-ots-ib = " \
+    file://spi-dev.cfg \
+    file://can.cfg \
+"
+
 KERNEL_IMAGETYPES += "Image.lzma"

@@ -1,0 +1,11 @@
+&spi1 {
+    spidev@0 {
+        compatible = "rohm,dh2228fv";
+        #address-cells = <1>;
+        #size-cells = <0>;
+
+        status = "okay";
+        spi-max-frequency = <1000000>;
+        reg = <0>;
+    };
+};

@@ -1,0 +1,24 @@
+/*
+ * axi_gpio
+ * - channel 0: 5-bit single ended
+ * - channel 1: 11-bit differential
+*/
+&axi_gpio {
+    gpio-line-names =
+        "gpio_a",
+        "gpio_b",
+        "gpio_c",
+        "gpio_d",
+        "gpio_e",
+        "lvds_a",
+        "lvds_b",
+        "lvds_c",
+        "lvds_d",
+        "lvds_e",
+        "lvds_f",
+        "lvds_g",
+        "lvds_h",
+        "lvds_i",
+        "lvds_j",
+        "lvds_k";
+};

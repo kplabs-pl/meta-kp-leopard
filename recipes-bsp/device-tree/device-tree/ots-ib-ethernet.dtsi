@@ -1,0 +1,68 @@
+/*
+ * Pin ethernet0 to gem2. The XSA enables all GEMs, so the generated aliases
+ * would otherwise make gem0 = ethernet0, and U-Boot's ethaddr (fa:31) would be
+ * written into gem0 as well, duplicating pn_rgmii's MAC.
+ *
+ * Static MACs (02:c0:f1:d7:fa:xx):
+ *   gem2 (pn_rgmii) 31, gem0 (sgmii0) 33, gem1 (sgmii1) 34
+ * gem0/gem1 are enabled later by the bitstream overlay; the MAC set here is
+ * kept when the overlay is applied.
+ */
+/ {
+    aliases {
+        ethernet0 = &gem2;   /* pn_rgmii */
+        ethernet1 = &gem1;   /* sgmii2 */
+        ethernet2 = &gem0;   /* sgmii1 */
+    };
+};
+
+&gem0 {
+    status = "disabled";
+    local-mac-address = [02 c0 f1 d7 fa 33];
+};
+
+&gem1 {
+    status = "disabled";
+    local-mac-address = [02 c0 f1 d7 fa 34];
+};
+
+&gem3 {
+    status = "disabled";
+};
+
+/* GEM2 - RGMII, owns the MDIO bus with external PHYs */
+&gem2 {
+    status = "okay";
+    phy-handle = <&gem2_phy>;
+    phy-mode = "rgmii-id";
+
+    local-mac-address = [02 c0 f1 d7 fa 31];
+
+    mdio2: mdio {
+        #address-cells = <1>;
+        #size-cells = <0>;
+
+        gem2_phy: phy@0 {
+            reg = <0>;
+            compatible = "ethernet-phy-id004d.d074";
+            vddio-supply = <&vddio>;
+            qca,clk-out-strength = <0>;
+        };
+
+        /* AR8033 for GEM0 SGMII */
+        gem0_phy: phy@1 {
+            compatible = "ethernet-phy-id004d.d074";
+            reg = <1>;
+            phy-mode = "sgmii";
+            vddio-supply = <&vddio>;
+        };
+
+        /* AR8033 for GEM1 SGMII */
+        gem1_phy: phy@2 {
+            compatible = "ethernet-phy-id004d.d074";
+            reg = <2>;
+            phy-mode = "sgmii";
+            vddio-supply = <&vddio>;
+        };
+    };
+};

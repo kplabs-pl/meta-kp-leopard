@@ -5,8 +5,18 @@ This layer provides boot firmware and linux image for KP Labs' Leopard DPU and L
 
 ## Available machines
 
-- ``leopard-dpu`` - Leopard DPU
+- ``leopard-dpu`` - Leopard DPU (deprecated), falls back to `leopard-dpu-zu9eg`; Will be removed in future releases
+- ``leopard-dpu-zu9eg`` - Leopard DPU, ZynqMP ZU9EG variant
+- ``leopard-dpu-zu15eg`` - Leopard DPU, ZynqMP ZU15EG variant
+- ``leopard-dpu-zu9eg-ots-ib`` - Leopard DPU with Off-The-Shelf Interface Board, ZynqMP ZU9EG variant
+- ``leopard-dpu-zu15eg-ots-ib`` - Leopard DPU with Off-The-Shelf Interface Board, ZynqMP ZU15EG variant
 - ``leopard-ebb`` - Leopard EBB
+
+### Leopard DPU with Off-The-Shelf Interface Board
+
+Images built for ``leopard-dpu-<zu9eg|zu15eg>-ots-ib`` require ``ots-ib-bitstream`` provider. KP Labs provide default ``reference-ots-ib-bitstream`` within this layer. It depends on Vivado design which has to be provided by user. Documentation on how to create such Vivado design is available on docs.kplabs.space
+
+User can provide their own ``ots-ib-bitstream``, just set `PREFERRED_PROVIDER_ots-ib-bitstream = "your_recipe"` in your machine definition file.
 
 
 ## Available Targets
